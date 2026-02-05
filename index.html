@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ramavati Public School &amp; Kids Zone</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Your styles (keep separate files if you need them) -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style1.css">
+  <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="top-bar">
+      <div class="container">
+        <div class="contact-info" aria-label="contact information">
+          <span><i class="fa-solid fa-phone" aria-hidden="true"></i> (+91) 7982464802</span>
+          <span><i class="fa-solid fa-envelope" aria-hidden="true"></i> ramavati.kidszone@gmail.com</span>
+          <span><i class="fa-solid fa-clock" aria-hidden="true"></i> Opening: </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="middle-bar">
+      <div class="container flex-between">
+        <div class="brand">
+          <img src="SchoolLogo.jpeg" alt="Ramavati Public School logo" class="logo">
+          <div class="school-name">
+            <h1><span class="blue-text">RAMAVATI PUBLIC SCHOOL &amp; KIDS ZONE</span></h1>
+            <!-- add tagline or mission if desired -->
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <nav class="nav-bar" aria-label="Primary">
+      <div class="container flex-between">
+        <ul class="nav-links" role="menu">
+          <li role="none"><a role="menuitem" href="#">HOME</a></li>
+          <li role="none"><a role="menuitem" href="#">RESULT <i class="fa-solid fa-chevron-down"
+                aria-hidden="true"></i></a></li>
+          <li role="none"><a role="menuitem" href="#">ABOUT <i class="fa-solid fa-chevron-down"
+                aria-hidden="true"></i></a></li>
+          <li role="none"><a role="menuitem" href="#">GALLERY <i class="fa-solid fa-chevron-down"
+                aria-hidden="true"></i></a></li>
+          <li role="none"><a role="menuitem" href="#">ADMISSION <i class="fa-solid fa-chevron-down"
+                aria-hidden="true"></i></a></li>
+          <li role="none"><a role="menuitem" href="#">CONTACT US</a></li>
+          <li role="none"><a role="menuitem" href="#">NEWS</a></li>
+        </ul>
+
+        <!-- <a href="#" class="apply-btn" aria-label="Apply now"><i class="fa-solid fa-pencil" aria-hidden="true"></i> APPLY NOW</a> -->
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION - Simple Slider -->
+  <section class="hero-slider" aria-label="Hero slider">
+    <div class="slider">
+      <div class="slide active" style="background-image: url('6.jpeg');" role="img" aria-label="Campus image 1"></div>
+      <div class="slide" style="background-image: url('5.jpeg');" role="img" aria-label="Campus image 2"></div>
+      <div class="slide" style="background-image: url('1.jpeg');" role="img" aria-label="Campus image 3"></div>
+    </div>
+
+    <div class="overlay" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <h1 class="main-title">RAMAVATI PUBLIC SCHOOL & KIDS ZONE</h1>
+      <p class="description">Welcome to our campus</p>
+      <a href="#" class="apply-cta">Apply Now</a>
+    </div>
+
+
+    <button class="nav-arrow left-arrow" aria-label="Previous slide">&#10094;</button>
+    <button class="nav-arrow right-arrow" aria-label="Next slide">&#10095;</button>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container footer-flex">
+      <div class="footer-column info">
+        <h3>Ramavati Public School &amp; Kids Zone</h3>
+        <p>9G7M+CHH, Narhiya South<br>Brahamsthan Road Ward No.- 4, Narahia Bazar, Madhubani Bihar 847108</p>
+        <p><strong>Phone:</strong> +91-7982464802</p>
+        <p><strong>Email:</strong> ramavati.kidszone@gmail.com</p>
+
+        <div class="social-icons" aria-label="social links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <strong>Ramavati Public School &amp; Kids Zone</strong> All Rights Reserved</p>
+        <p class="designed">Designed by <a href="#">Bhushan Kumar</a></p>
+      </div>
+    </div>
+
+    <div class="floating-actions" aria-hidden="false">
+      <a href="#" class="whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      <a href="#" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"
+          aria-hidden="true"></i></a>
+    </div>
+    <div class="info-blocks" aria-hidden="false">
+      <div class="info-item">
+        <div class="icon-circle" aria-hidden="true"><i class="fa-solid fa-phone"></i></div>
+        <div class="info-text">
+          <label>Call Now</label>
+          <span>(+91) 7982464802</span>
+        </div>
+      </div>
+
+  </footer>
+
+
+  <!-- Minimal slider script: works with the markup above -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const slides = document.querySelectorAll('.hero-slider .slide');
+      const prevBtn = document.querySelector('.left-arrow');
+      const nextBtn = document.querySelector('.right-arrow');
+
+      if (!slides.length) return;
+
+      let index = 0;
+      const show = (i) => {
+        slides.forEach(s => s.classList.remove('active'));
+        slides[(i + slides.length) % slides.length].classList.add('active');
+      };
+
+      prevBtn.addEventListener('click', () => {
+        index = (index - 1 + slides.length) % slides.length;
+        show(index);
+      });
+
+      nextBtn.addEventListener('click', () => {
+        index = (index + 1) % slides.length;
+        show(index);
+      });
+
+      // autoplay
+      let autoplay = setInterval(() => {
+        index = (index + 1) % slides.length;
+        show(index);
+      }, 5000);
+
+      // pause on mouse enter, resume on leave
+      const hero = document.querySelector('.hero-slider');
+      hero.addEventListener('mouseenter', () => clearInterval(autoplay));
+      hero.addEventListener('mouseleave', () => {
+        clearInterval(autoplay);
+        autoplay = setInterval(() => {
+          index = (index + 1) % slides.length;
+          show(index);
+        }, 5000);
+      });
+    });
+
+
+  </script>
+
+</body>
+
+</html>
